@@ -1,0 +1,18 @@
+public class ch07_Arithmeticoperators {
+    public static void main(String[] args){
+        int i=10;
+        int j=3;
+
+        System.out.println(i+j);
+
+        System.out.println(i-j);
+
+        System.out.println(i*j);
+
+        System.out.println(i/j);
+
+        System.out.println(i/(float)j);
+
+        System.out.println((i%j));
+    }
+}
